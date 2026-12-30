@@ -1,8 +1,13 @@
 # Emergency Surgical Disease Simulation
 
+[![Site](https://img.shields.io/badge/site-adrenolitik.github.io%2Fcito--sim-e0694f)](https://adrenolitik.github.io/cito-sim/) [![GitHub Pages](https://img.shields.io/website?url=https%3A%2F%2Fadrenolitik.github.io%2Fcito-sim%2F&label=pages&up_message=online&down_message=offline&color=e0694f)](https://adrenolitik.github.io/cito-sim/) [![License: MIT](https://img.shields.io/github/license/adrenolitik/cito-sim?label=license&color=e0694f)](LICENSE)
+
 A separate version of the “One Diagnosis” project about ten emergency surgical diseases. One self-contained `index.html`: no build step, no dependencies, no network. It follows the structure of the main project, [odin-diagnoz](https://github.com/adrenolitik/odin-diagnoz).
 
 The interface is bilingual: on the first visit the language is chosen from the browser; the **RU / EN** switch in the top right corner overrides it and the choice is saved. Russian description: [README.ru.md](README.ru.md).
+
+**Site:** https://adrenolitik.github.io/cito-sim/
+**Repository:** https://github.com/adrenolitik/cito-sim
 
 ## What it is
 

@@ -1,8 +1,13 @@
 # Симуляция экстренных хирургических заболеваний
 
+[![Сайт](https://img.shields.io/badge/site-adrenolitik.github.io%2Fcito--sim-e0694f)](https://adrenolitik.github.io/cito-sim/) [![GitHub Pages](https://img.shields.io/website?url=https%3A%2F%2Fadrenolitik.github.io%2Fcito-sim%2F&label=pages&up_message=online&down_message=offline&color=e0694f)](https://adrenolitik.github.io/cito-sim/) [![Лицензия](https://img.shields.io/github/license/adrenolitik/cito-sim?label=license&color=e0694f)](LICENSE)
+
 Отдельная версия проекта «Один диагноз» о десяти неотложных хирургических болезнях. Один самодостаточный файл `index.html`: без сборки, зависимостей и сети. Построена по образцу основной программы [odin-diagnoz](https://github.com/adrenolitik/odin-diagnoz).
 
 Интерфейс двуязычный: при первом визите язык выбирается по браузеру; кнопки **RU / EN** в правом верхнем углу меняют его, и выбор сохраняется. English description: [README.md](README.md).
+
+**Сайт:** https://adrenolitik.github.io/cito-sim/
+**Репозиторий:** https://github.com/adrenolitik/cito-sim
 
 ## Что это
 
